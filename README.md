@@ -1,22 +1,28 @@
 # Superteam Bounty Radar
 
-A polished static demo for scanning Solana ecosystem bounties.
+A portfolio demo for Solana ecosystem bounty applications.
 
-## Why this helps
+## Why it exists
 
-- Shows frontend taste with a custom layout and responsive styling
-- Demonstrates light data processing and filtering logic
-- Fits Superteam Earn applications for frontend, script, and data tasks
+This repo is meant to show that I can ship a small, polished frontend with a bit of logic behind it. It is useful as a sample when applying to:
 
-## What it does
+- frontend bounties
+- script or automation tasks
+- lightweight data-processing work
 
-- Filters opportunities by skill, search term, and effort
-- Ranks tasks by fit score
-- Summarizes bounty count, average payout, and fast-fit tasks
+## What it demonstrates
+
+- responsive layout and visual polish
+- filtering and ranking logic
+- a clear product story for bounty triage
 
 ## Run
 
 Open `index.html` in a browser.
+
+## How to present it
+
+Use this repo as a link in applications and describe it as a compact dashboard prototype for scanning and prioritizing bounty work.
 
 ## Suggested GitHub bio
 
