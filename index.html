@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Superteam Bounty Radar</title>
+    <meta
+      name="description"
+      content="A polished Solana bounty dashboard for scanning, filtering, and triaging Superteam Earn opportunities."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="background">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="grid"></div>
+    </div>
+
+    <main class="shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">SOLANA ECOSYSTEM / SUPERTEAM EARN</p>
+          <h1>Scan bounties fast. Pick one you can actually ship.</h1>
+          <p class="lede">
+            A compact dashboard for tracking frontend, script, and data tasks with
+            clear effort, payout, and fit signals.
+          </p>
+        </div>
+
+        <section class="stats" aria-label="summary stats">
+          <article>
+            <strong id="bountyCount">0</strong>
+            <span>Bounties</span>
+          </article>
+          <article>
+            <strong id="avgPayout">$0</strong>
+            <span>Avg payout</span>
+          </article>
+          <article>
+            <strong id="bestFit">0</strong>
+            <span>Fast fits</span>
+          </article>
+        </section>
+      </header>
+
+      <section class="panel controls">
+        <label>
+          Search
+          <input id="search" type="search" placeholder="frontend, script, dashboard..." />
+        </label>
+
+        <label>
+          Skill
+          <select id="skill">
+            <option value="all">All</option>
+            <option value="frontend">Frontend</option>
+            <option value="script">Script</option>
+            <option value="data">Data</option>
+            <option value="rust">Rust</option>
+          </select>
+        </label>
+
+        <label>
+          Max effort
+          <input id="effort" type="range" min="1" max="5" value="3" />
+          <span class="hint"><span id="effortValue">3</span> / 5</span>
+        </label>
+      </section>
+
+      <section class="layout">
+        <section class="panel list">
+          <div class="section-head">
+            <h2>Open opportunities</h2>
+            <p>Only show tasks you could finish this week.</p>
+          </div>
+          <div id="cards" class="cards"></div>
+        </section>
+
+        <aside class="panel sidebar">
+          <div class="section-head">
+            <h2>Profile angle</h2>
+            <p>What your GitHub should say right now.</p>
+          </div>
+
+          <div class="profile-box">
+            <p class="label">Recommended headline</p>
+            <p class="profile-text">
+              Frontend / Automation Developer. TypeScript, React, Python, some Rust.
+            </p>
+          </div>
+
+          <div class="profile-box">
+            <p class="label">Best repo types</p>
+            <ul>
+              <li>Small React UI with real interactions</li>
+              <li>Python script that cleans or transforms data</li>
+              <li>One clean README with screenshots and setup</li>
+            </ul>
+          </div>
+
+          <div class="profile-box">
+            <p class="label">Pitch rule</p>
+            <p>
+              Apply only if you can deliver in 48 hours. First win matters more than
+              big payout.
+            </p>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
